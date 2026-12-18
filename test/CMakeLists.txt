@@ -1,4 +1,4 @@
-find_package(Boost COMPONENTS unit_test_framework system filesystem serialization thread)
+find_package(Boost COMPONENTS unit_test_framework filesystem serialization thread)
 
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(PLUGIN_LIBS plugin_manager class_loader_melodic)

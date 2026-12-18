@@ -1,4 +1,4 @@
-find_package(Boost COMPONENTS serialization filesystem system thread)
+find_package(Boost COMPONENTS serialization filesystem thread)
 
 set(headers items/ItemBase.hpp
             items/Item.hpp
@@ -81,7 +81,6 @@ rock_library(envire_core
     DEPS
         Boost::filesystem
         Boost::serialization
-        Boost::system
         Boost::thread
 )
 
